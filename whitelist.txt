@@ -233,7 +233,6 @@ gsp1.apple.com
 gstatic.com
 gstaticadssl.l.google.com
 h-sdk.online-metrix.net
-@@||h8ww9.clksz.com^
 help.ui.xboxlive.com
 hls.ted.com
 hosts-file.net
@@ -545,4 +544,3 @@ yt3.ggpht.com
 z.cdn.turner.com
 zee.cws.conviva.com
 zeustracker.abuse.ch
-@@||zmfcxr.srnky.com^
